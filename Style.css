@@ -1,0 +1,136 @@
+/* General Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #222;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background-color: #2b4c3f;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Navigation Menu */
+nav {
+    background-color: #3d6b57;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffdd57;
+}
+
+nav a:active {
+    color: #ffa500;
+}
+
+/* Page Layout */
+.container {
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Content Boxes */
+.box {
+    background-color: #eef5f0;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+/* Images */
+img {
+    width: 350px;
+    border-radius: 8px;
+}
+
+/* Footer */
+footer {
+    background-color: #2b4c3f;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+}
+.navbar {
+    background-color: #3d6b57;
+    padding: 10px;
+    text-align: center;
+}
+
+.navbar a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #ffdd57;
+}
+
+.navbar a:active {
+    color: #ffa500;
+}
+.favicon-icon {
+    width: 32px;
+    height: 32px;
+    background-image: url("favicon-32x32.png");
+    background-size: cover;
+    display: inline-block;
+    vertical-align: middle;
+}
+.site-header {
+    background-image: url("Panda standing.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+    padding: 40px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.header-content {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.site-header h1 {
+    margin: 0;
+    font-size: 32px;
+    font-weight: 700;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.4);
+}
+
+.site-header nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 18px;
+    font-weight: 500;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.4);
+    transition: opacity 0.2s ease;
+}
+
+.site-header nav a:hover {
+    opacity: 0.7;
+}
